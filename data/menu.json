@@ -247,5 +247,100 @@
       "kjotsupa2.png",
       "pastarettur.png"
     ]
+  },
+  {
+    "start": "2026-11-30",
+    "end": "2026-12-04",
+    "label": "30. nóvember - 4. desember",
+    "meals": [
+      "Fiskibollur, hrísgrjón og sósa",
+      "Slátur, kartöflur og jafningur",
+      "Nætursöltuð ýsa, kartöflur, rúgbrauð og laukfeiti",
+      "Aspassúpa og hvítlauksbrauð",
+      "Kjúklingabollur, hrísgrjón og sósa"
+    ],
+    "images": [
+      "fiskibollur2.png",
+      "slatur.png",
+      "naetursoltud_ysa3.png",
+      "aspassupa.png",
+      "kjuklingabollur2.png"
+    ]
+  },
+  {
+    "start": "2026-12-07",
+    "end": "2026-12-11",
+    "label": "7. - 11. desember",
+    "meals": [
+      "Karrýfiskréttur og hrísgrjón",
+      "Hakk og spaghetti",
+      "Soðin ýsa, kartöflur, rúgbrauð og laukfeiti",
+      "Jólamatur",
+      "Grænmetisbuff, hrísgrjón og köld sósa"
+    ],
+    "images": [
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png"
+    ]
+  },
+  {
+    "start": "2026-12-14",
+    "end": "2026-12-18",
+    "label": "14. - 18. desember",
+    "meals": [
+      "Fiskborgari, sósa og grænmeti",
+      "Kjöthfarsbollur, kartöflur og feiti",
+      "Mexíkófiskur og hrísgrjón",
+      "VAL NEMENDA",
+      "LITLU JÓL - JÓLAFRÍ"
+    ],
+    "images": [
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png"
+    ]
+  },
+  {
+    "start": "2026-12-21",
+    "end": "2026-12-25",
+    "label": "21. - 25. desember",
+    "meals": [
+      "JÓLAFRÍ",
+      "JÓLAFRÍ",
+      "JÓLAFRÍ",
+      "JÓLAFRÍ",
+      "JÓLAFRÍ"
+    ],
+    "images": [
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png"
+    ]
+  },
+  {
+    "start": "2026-12-28",
+    "end": "2027-01-01",
+    "label": "28. desember - 1. janúar",
+    "meals": [
+      "JÓLAFRÍ",
+      "JÓLAFRÍ",
+      "JÓLAFRÍ",
+      "JÓLAFRÍ",
+      "JÓLAFRÍ"
+    ],
+    "images": [
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png",
+      "placeholder.png"
+    ]
   }
 ]
