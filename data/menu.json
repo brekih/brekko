@@ -254,16 +254,16 @@
     "label": "30. nóvember - 4. desember",
     "meals": [
       "Fiskibollur, hrísgrjón og sósa",
-      "Slátur, kartöflur og jafningur",
-      "Nætursöltuð ýsa, kartöflur, rúgbrauð og laukfeiti",
       "Aspassúpa og hvítlauksbrauð",
+      "Nætursöltuð ýsa, kartöflur, rúgbrauð og laukfeiti",
+      "Slátur, kartöflur og jafningur",
       "Kjúklingabollur, hrísgrjón og sósa"
     ],
     "images": [
       "fiskibollur2.png",
-      "slatur.png",
-      "naetursoltud_ysa3.png",
       "aspassupa.png",
+      "naetursoltud_ysa3.png",
+      "slatur.png",
       "kjuklingabollur2.png"
     ]
   },
